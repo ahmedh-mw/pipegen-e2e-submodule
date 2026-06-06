@@ -1,0 +1,9 @@
+name = "PipegenE2ESubmoduleProject"
+
+[project]
+startup-folder = "."
+
+[folders]
+path = [
+    "results",
+]
